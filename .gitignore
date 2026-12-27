@@ -1,0 +1,29 @@
+# Clinical data — never commit real or synthetic source datasets
+*.csv
+*.zip
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+output/
+data/
+coherent-clinical-data-csv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets / local env
+.env
+*.salt
+*.key
